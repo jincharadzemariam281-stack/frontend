@@ -1,0 +1,110 @@
+.article-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+  transition:
+    transform var(--transition-base),
+    border-color var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.article-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-text-primary);
+  box-shadow: var(--shadow-elevated);
+}
+
+.article-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  padding: 1.5rem;
+}
+
+.article-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.article-card__category {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent-dark);
+}
+
+.article-card__time {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.article-card__title {
+  font-size: 1.5rem;
+  line-height: 1.15;
+  margin-bottom: 0.7rem;
+}
+
+.article-card__title-btn {
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  transition: color var(--transition-fast);
+}
+
+.article-card__title-btn:hover,
+.article-card__title a:hover {
+  color: var(--color-accent-dark);
+}
+
+.article-card__summary {
+  font-size: 0.9rem;
+  line-height: 1.62;
+  color: var(--color-text-secondary);
+  margin-bottom: 1.5rem;
+  flex: 1 1 auto;
+}
+
+.article-card__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.article-card__source {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.article-card__read {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  align-self: flex-start;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  transition: color var(--transition-fast), gap var(--transition-fast);
+}
+
+.article-card:hover .article-card__read {
+  color: var(--color-accent-dark);
+  gap: 0.55rem;
+}

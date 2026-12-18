@@ -1,0 +1,259 @@
+.studio-header {
+  padding-block: clamp(2.25rem, 4vw, 3.25rem);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.studio-header__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+}
+
+.studio-header__title {
+  margin-top: 0.65rem;
+  font-size: clamp(2.2rem, 4vw, 3.25rem);
+}
+
+.studio-header__subtitle {
+  margin-top: 0.85rem;
+  max-width: 58ch;
+  color: var(--color-text-secondary);
+  font-size: 0.96rem;
+}
+
+.studio-workspace-section {
+  padding-block: clamp(2rem, 4vw, 3.25rem);
+}
+
+.studio-layout {
+  display: grid;
+  grid-template-columns: 310px 1fr;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.studio-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.studio-panel {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  padding: 1.25rem;
+}
+
+.studio-panel__header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+}
+
+.studio-panel__header h2 {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.studio-control-group + .studio-control-group {
+  margin-top: 1.15rem;
+}
+
+.studio-control-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.studio-option-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.4rem;
+}
+
+.studio-choice {
+  padding: 0.48rem 0.35rem;
+  font-size: 0.78rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-secondary);
+  text-align: center;
+  transition: all var(--transition-fast);
+}
+
+.studio-choice:hover {
+  border-color: var(--color-text-primary);
+  color: var(--color-text-primary);
+}
+
+.studio-choice--active {
+  background-color: var(--color-text-primary);
+  border-color: var(--color-text-primary);
+  color: var(--color-bg-primary);
+  font-weight: 500;
+}
+
+.studio-select {
+  width: 100%;
+  padding: 0.62rem 0.75rem;
+  font-size: 0.88rem;
+  background-color: var(--color-bg-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+}
+
+.suggested-prompts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.suggested-prompt-btn {
+  text-align: left;
+  padding: 0.65rem 0.8rem;
+  font-size: 0.83rem;
+  line-height: 1.45;
+  background-color: var(--color-bg-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  color: var(--color-text-primary);
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.suggested-prompt-btn:hover:not(:disabled) {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-text-primary);
+  transform: translateX(2px);
+}
+
+.suggested-prompt-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Chat Area */
+.studio-chat {
+  display: flex;
+  flex-direction: column;
+  min-height: 580px;
+  max-height: 76vh;
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+}
+
+.studio-messages {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: clamp(1rem, 2.5vw, 1.75rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.studio-empty {
+  margin: auto;
+  max-width: 46ch;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.studio-empty h2 {
+  margin-top: 0.75rem;
+  font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+}
+
+.studio-empty p {
+  margin-top: 0.75rem;
+  font-size: 0.92rem;
+  color: var(--color-text-secondary);
+}
+
+.studio-loading,
+.studio-error {
+  width: 100%;
+}
+
+.studio-composer {
+  background-color: var(--color-white);
+  border-top: 1px solid var(--color-border);
+  padding: 0.9rem 1.1rem;
+}
+
+.studio-composer__input {
+  width: 100%;
+  border: none;
+  resize: none;
+  background: transparent;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  padding: 0.25rem 0;
+}
+
+.studio-composer__input:focus {
+  outline: none;
+}
+
+.studio-composer__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.65rem;
+  margin-top: 0.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.studio-composer__hint {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.studio-composer__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (max-width: 960px) {
+  .studio-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-chat {
+    min-height: 480px;
+    max-height: none;
+  }
+
+  .studio-messages {
+    max-height: 55vh;
+  }
+}
+
+@media (max-width: 480px) {
+  .studio-composer__hint {
+    display: none;
+  }
+
+  .studio-composer__footer {
+    justify-content: flex-end;
+  }
+}

@@ -1,0 +1,103 @@
+.chat-message {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-width: 86%;
+  animation: pageFadeIn 260ms var(--ease-editorial) both;
+}
+
+.chat-message--user {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.chat-message--assistant {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.chat-message__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+.chat-message__badge {
+  text-transform: capitalize;
+  letter-spacing: 0.02em;
+  padding: 0.1rem 0.45rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-bg-secondary);
+  color: var(--color-text-secondary);
+}
+
+.chat-message__bubble {
+  padding: 1.05rem 1.25rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.chat-message--user .chat-message__bubble {
+  background-color: var(--color-dark-surface);
+  color: var(--color-bg-primary);
+}
+
+.chat-message--assistant .chat-message__bubble {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+}
+
+.chat-formatted {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.chat-heading {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  margin-top: 0.25rem;
+  color: var(--color-text-primary);
+}
+
+.chat-paragraph {
+  margin: 0;
+}
+
+.chat-list {
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.chat-inline-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.85em;
+  padding: 0.12rem 0.35rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-bg-secondary);
+}
+
+.chat-code-block {
+  margin: 0;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-dark-surface);
+  color: var(--color-bg-primary);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.83rem;
+  overflow-x: auto;
+}
+
+@media (max-width: 640px) {
+  .chat-message {
+    max-width: 96%;
+  }
+}
